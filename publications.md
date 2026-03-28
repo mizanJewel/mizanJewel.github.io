@@ -12,6 +12,7 @@ permalink: /publications/
   <div class="meta">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</div>
   <div class="links">
     <a href="https://arxiv.org/abs/2512.09092" target="_blank" rel="noreferrer">Paper</a>
+    <a href="{{ '/assets/files/MDSE_poster.pdf' | relative_url }}" download>Poster (PDF)</a>
   </div>
 </div>
 
@@ -56,6 +57,6 @@ permalink: /publications/
   </div>
 </div>
 
-
+<hr/>
 <!-- <p class="small">You can add “Code”, “Slides”, and “Video” links inside each publication block as needed.</p> -->
 

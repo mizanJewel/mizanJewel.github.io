@@ -40,12 +40,18 @@ I am a PhD candidate in Computer Science at Missouri University of Science and T
 - **WACV 2026 (Accepted):** *Explaining the Unseen: Multimodal Vision-Language Reasoning for Situational Awareness in Underground Mining Disasters.*  
   <span class="small">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</span> — [paper](https://arxiv.org/abs/2512.09092)
 
+- **COMSNETS 2026:** *Future Mining: Learning for Safety and Security.*  
+  <span class="small">Md. S. Rahman, M. R. Jewel, S. Madria, S. Frimpong</span> — [paper](https://ieeexplore.ieee.org/abstract/document/11418131)
+
 - **IEEE BigData 2024:** *DIS-Mine: Instance Segmentation for Disaster-Awareness in Poor-Light Condition in Underground Mines.*  
   <span class="small">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</span> — [paper](https://arxiv.org/abs/2411.13544)
 
 ## Recent News
+- **2026:** Won best poster award in **NextGen Pathways Symposium 2026**.
+- **2026:** Presented Poster in **IEEE/CVF WACV 2026**.
 - **2026:** Received **WACV PhD Consortium 2026 travel grant**.
 - **2025:** Paper accepted at **IEEE/CVF WACV 2026**.
+- **2025:** Paper accepted at **COMSNETS 2026**.
 - **2025:** **Completed NSF Local I-CORPS (Great Lakes Region)**.
 - **2025:** REU: mentored **2 undergraduates (REU 2025)**
 - **2024:** Paper accepted at **IEEE BigData 2024**

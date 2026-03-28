@@ -6,8 +6,11 @@ permalink: /news/
 
 ## Recent News
 
+- **2026:** Won best poster award in **NextGen Pathways Symposium 2026**.
+- **2026:** Presented Poster in **IEEE/CVF WACV 2026**.
 - **2026:** Received **WACV PhD Consortium 2026 travel grant**.
 - **2025:** Paper accepted at **IEEE/CVF WACV 2026**.
+- **2025:** Paper accepted at **COMSNETS 2026**.
 - **2025:** **Completed NSF Local I-CORPS (Great Lakes Region)**.
 - **2025:** REU: mentored **2 undergraduates (REU 2025)**
 - **2024:** Paper accepted at **IEEE BigData 2024**

@@ -37,6 +37,9 @@ I am a PhD candidate in Computer Science at Missouri University of Science and T
 - BSc, Computer Science & Engineering — Bangladesh University of Engineering and Technology (Feb 2015 – Apr 2019)
 
 ## Recent Publications
+- **WACV 2027 (Accepted):** *Thermal Phantom: Perceptually Consistent Adversarial Attack on Thermal Object Detectors*  
+  <span class="small">N. Omar, M. R. Jewel, S. Madria</span>
+
 - **WACV 2026 (Accepted):** *Explaining the Unseen: Multimodal Vision-Language Reasoning for Situational Awareness in Underground Mining Disasters.*  
   <span class="small">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</span> — [paper](https://arxiv.org/abs/2512.09092)
 
@@ -47,6 +50,7 @@ I am a PhD candidate in Computer Science at Missouri University of Science and T
   <span class="small">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</span> — [paper](https://arxiv.org/abs/2411.13544)
 
 ## Recent News
+- **2026:** Paper accepted at **IEEE/CVF WACV 2027**.
 - **2026:** Won best poster award in **NextGen Pathways Symposium 2026**.
 - **2026:** Presented Poster in **IEEE/CVF WACV 2026**.
 - **2026:** Received **WACV PhD Consortium 2026 travel grant**.

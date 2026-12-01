@@ -17,15 +17,6 @@ permalink: /publications/
 </div>
 
 <div class="pub">
-  <strong>Future Mining: Learning for Safety and Security</strong>
-  <div class="meta">2026 18th International Conference on COMmunication Systems and NETworks (COMSNETS) . India</div>
-  <div class="meta">M. S. Rahman, M. R. Jewel, S. Madria</div>
-  <div class="links">
-    <a href="https://arxiv.org/abs/2512.09092" target="_blank" rel="noreferrer">Paper</a>
-  </div>
-</div>
-
-<div class="pub">
   <strong>DIS-Mine: Instance Segmentation for Disaster-Awareness in Poor-Light Condition in Underground Mines</strong>
   <div class="meta">IEEE International Conference on Big Data (BigData) 2024 · Washington DC, USA · pp. 6279–6288</div>
   <div class="meta">M. R. Jewel, M. Elmahallawy, S. Madria, S. Frimpong</div>
@@ -34,6 +25,25 @@ permalink: /publications/
     <a href="{{ '/assets/files/IEEE_BigData_PSBD_2024_DIS-Mine.pdf' | relative_url }}" download>Presentation (PDF)</a>
   </div>
   <!-- [presentation]({{ '/assets/files/IEEE BigData PSBD 2024 DIS-Mine.pdf' | relative_url }}) -->
+</div>
+
+Thermal Phantom: Perceptually Consistent Adversarial Attack on Thermal Object Detectors
+Nuzaer Omar ⋅ Mizanur Rahman Jewel ⋅ Sanjay Madria
+
+
+<div class="pub">
+  <strong>Thermal Phantom: Perceptually Consistent Adversarial Attack on Thermal Object Detectors</strong>
+  <div class="meta">IEEE/CVF WACV 2027 (Accepted) · Orlando, Florida</div>
+  <div class="meta">N. Omar, M. R. Jewel, S. Madria</div>
+</div>
+
+<div class="pub">
+  <strong>Future Mining: Learning for Safety and Security</strong>
+  <div class="meta">2026 18th International Conference on COMmunication Systems and NETworks (COMSNETS) . India</div>
+  <div class="meta">M. S. Rahman, M. R. Jewel, S. Madria</div>
+  <div class="links">
+    <a href="https://arxiv.org/abs/2512.09092" target="_blank" rel="noreferrer">Paper</a>
+  </div>
 </div>
 
 <div class="pub">

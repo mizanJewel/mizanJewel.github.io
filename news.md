@@ -6,6 +6,7 @@ permalink: /news/
 
 ## Recent News
 
+- **2026:** Paper accepted at **IEEE/CVF WACV 2027**.
 - **2026:** Won best poster award in **NextGen Pathways Symposium 2026**.
 - **2026:** Presented Poster in **IEEE/CVF WACV 2026**.
 - **2026:** Received **WACV PhD Consortium 2026 travel grant**.
